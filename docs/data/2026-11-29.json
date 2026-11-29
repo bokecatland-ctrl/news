@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:44:14.555826+09:00",
+  "model": "gemini-2.5-flash",
+  "daily_digest": {
+    "headline": "今日のピックアップ",
+    "points": [
+      "【国内】札幌 住宅が全焼する火事 1人遺体で見つかり1人意識不明の重体",
+      "【国際】“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
+      "【ホテル】西日本鉄道、国際物流好調などで増収 27年3月期第2四半期決算"
+    ],
+    "alert": null
+  },
+  "categories": {
+    "domestic": [
+      {
+        "title": "札幌 住宅が全焼する火事 1人遺体で見つかり1人意識不明の重体",
+        "tag": null,
+        "summary": "29日の朝早く、札幌市で住宅が全焼する火事があり、1人が遺体で見つかったほか、2人が病院に運ばれました。警察によりますと、搬送された2人のうち1人は意識不明の重体で、警察は身元の確認を進めるとともに火…",
+        "source": "NHK 社会",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261129de83179",
+        "importance": 3,
+        "published": "2026-11-29T02:39:47+00:00"
+      },
+      {
+        "title": "“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
+        "tag": null,
+        "summary": "アメリカの有力紙は、宇宙開発企業「スペースX」が提供する人工衛星を使ったインターネット接続サービスがイランによる攻撃に利用されていたとしたうえで、安全保障上の脅威となる事態への懸念を伝えています。",
+        "source": "NHK 主要",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261129de83175",
+        "importance": 3,
+        "published": "2026-11-29T02:34:13+00:00"
+      },
+      {
+        "title": "東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか",
+        "tag": null,
+        "summary": "28日夜、東京 世田谷区の三軒茶屋駅の連絡通路で、50代の男性が頭などを殴られ、死亡しました。男性を殴ったとみられる男はそのまま立ち去ったということで、警視庁は傷害致死事件として逃げた男の行方を捜査し…",
+        "source": "NHK 主要",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261129de83177",
+        "importance": 3,
+        "published": "2026-11-29T02:30:32+00:00"
+      },
+      {
+        "title": "当選5回で7党目…執行部に従ってきた議員が語る野党の「失敗学」",
+        "tag": null,
+        "summary": "",
+        "source": "朝日新聞 ニュース",
+        "url": "http://www.asahi.com/articles/ASVCV062LVCVUTFK003M.html?ref=rss",
+        "importance": 3,
+        "published": "2026-11-29T02:30:00+00:00"
+      }
+    ],
+    "international": [
+      {
+        "title": "“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
+        "tag": null,
+        "summary": "アメリカの有力紙は、宇宙開発企業「スペースX」が提供する人工衛星を使ったインターネット接続サービスがイランによる攻撃に利用されていたとしたうえで、安全保障上の脅威となる事態への懸念を伝えています。",
+        "source": "NHK 国際",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261129de83175",
+        "importance": 3,
+        "published": "2026-11-29T02:34:13+00:00"
+      },
+      {
+        "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+        "tag": null,
+        "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+        "importance": 3,
+        "published": "2026-11-29T01:53:50+00:00"
+      },
+      {
+        "title": "Police officer set on fire during Albania protests",
+        "tag": null,
+        "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+        "importance": 3,
+        "published": "2026-11-29T01:47:57+00:00"
+      },
+      {
+        "title": "Electric scooter interrupts Polish football match",
+        "tag": null,
+        "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+        "importance": 3,
+        "published": "2026-11-29T01:32:06+00:00"
+      }
+    ],
+    "hotel": [
+      {
+        "title": "西日本鉄道、国際物流好調などで増収 27年3月期第2四半期決算",
+        "tag": null,
+        "summary": "国際物流事業の輸出入取扱高の増加、ビジネスサポート業における農業関連事業の寄与、鉄道事業での運賃改定効果などで増収。営業利益、経常利益は増益となった一方、中間純利益は投資有価証券売却益の減少で減益となった。業績予想は営 [&#8230;] The post 西日本鉄道、国際物流好調などで増収 27年3月期第2四半期決算 first appeared on 観光経済新聞 .",
+        "source": "観光経済新聞",
+        "url": "https://www.kankokeizai.com/2611291130ks/",
+        "importance": 3,
+        "published": "2026-11-29T02:30:08+00:00"
+      },
+      {
+        "title": "観光経済新聞チャンネル【アーカイブ動画】",
+        "tag": null,
+        "summary": "観光経済新聞チャンネルとは 観光経済新聞社は、日本の観光業界と地域の活性化に貢献するという思いのもと、2023年10月から「観光経済新聞チャンネル」をスタートしました。私どもの経営理念は、「あすの経営に役立つ情報とノウ [&#8230;] The post 観光経済新聞チャンネル【アーカイブ動画】 first appeared on 観光経済新聞 .",
+        "source": "観光経済新聞",
+        "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+        "importance": 3,
+        "published": "2026-11-29T02:00:45+00:00"
+      }
+    ],
+    "tech_ai": [
+      {
+        "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+        "tag": null,
+        "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882",
+        "source": "Hacker News (Front Page)",
+        "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+        "importance": 3,
+        "published": "2026-11-29T00:57:07+00:00"
+      },
+      {
+        "title": "Almost every great Black Friday deal is still available",
+        "tag": null,
+        "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns ",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "importance": 3,
+        "published": "2026-11-29T00:29:18+00:00"
+      },
+      {
+        "title": "Lua as a Query Language",
+        "tag": null,
+        "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 27 # Comments: 7",
+        "source": "Hacker News (Front Page)",
+        "url": "https://remy.wang/blog/lua-ql.html",
+        "importance": 3,
+        "published": "2026-11-29T00:09:06+00:00"
+      },
+      {
+        "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+        "tag": null,
+        "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+        "source": "ITmedia AI+",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+        "importance": 3,
+        "published": "2026-11-28T23:00:00+00:00"
+      }
+    ]
+  }
+}
