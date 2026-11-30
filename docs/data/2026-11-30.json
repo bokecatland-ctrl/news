@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:01:35.799918+09:00",
+  "model": "gemini-2.5-flash",
+  "daily_digest": {
+    "headline": "今日のピックアップ",
+    "points": [
+      "【国内】関文科相 政治資金パーティー 去年は計13回開催",
+      "【国際】北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+      "【ホテル】【観光トピック】大分県 各地でイルミネーション"
+    ],
+    "alert": null
+  },
+  "categories": {
+    "domestic": [
+      {
+        "title": "関文科相 政治資金パーティー 去年は計13回開催",
+        "tag": null,
+        "summary": "先週、参議院で問責決議案が否決された、関文部科学大臣に関連する去年分の政治資金収支報告書が30日公開され、去年はあわせて13回の政治資金パーティーを開催していたことが分かりました。",
+        "source": "NHK 主要",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83512",
+        "importance": 3,
+        "published": "2026-11-30T02:59:04+00:00"
+      },
+      {
+        "title": "株価 値上がり AI・半導体関連の銘柄中心に買い戻しが続く",
+        "tag": null,
+        "summary": "週明けの30日の東京株式市場、AIや半導体関連の銘柄を中心に買い注文が出て株価は値上がりしています。",
+        "source": "NHK 経済",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83540",
+        "importance": 3,
+        "published": "2026-11-30T02:58:16+00:00"
+      },
+      {
+        "title": "宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か",
+        "tag": null,
+        "summary": "宮城県の山中で身元が分からない2人の遺体が見つかった事件で、行方が分からなくなっている横浜市の女子高校生を連れ去った疑いで逮捕された容疑者のスマートフォンに女子高校生のSNSに自分からメッセージを送っ…",
+        "source": "NHK 主要",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83495",
+        "importance": 3,
+        "published": "2026-11-30T02:56:35+00:00"
+      },
+      {
+        "title": "札幌市の交通情報サービスに不正アクセス 虚偽の運行情報が流れる",
+        "tag": null,
+        "summary": "",
+        "source": "朝日新聞 ニュース",
+        "url": "http://www.asahi.com/articles/ASVC92Q67VC9IIPE00BM.html?ref=rss",
+        "importance": 3,
+        "published": "2026-11-30T02:51:58+00:00"
+      }
+    ],
+    "international": [
+      {
+        "title": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+        "tag": null,
+        "summary": "中国の国営メディアは北朝鮮のキム・ジョンウン（金正恩）総書記が国賓として中国を訪問すると伝えました。 アメリカのトランプ大統領がキム総書記との会談に意欲を示すなか、米中の首脳は今月に続いて来月も会談…",
+        "source": "NHK 国際",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+        "importance": 3,
+        "published": "2026-11-30T02:48:26+00:00"
+      },
+      {
+        "title": "Kim Jong Un to visit China, says state media",
+        "tag": null,
+        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "importance": 3,
+        "published": "2026-11-30T02:41:45+00:00"
+      },
+      {
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "tag": null,
+        "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+        "importance": 3,
+        "published": "2026-11-30T02:04:11+00:00"
+      },
+      {
+        "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+        "tag": null,
+        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+        "importance": 3,
+        "published": "2026-11-30T02:00:50+00:00"
+      }
+    ],
+    "hotel": [
+      {
+        "title": "【観光トピック】大分県 各地でイルミネーション",
+        "tag": null,
+        "summary": "夜の街を鮮やかに彩るイルミネーション。大分県も県内各地にイルミネーションスポットがあり、多くの人でにぎわっている。 大分市「おおいた光のファンタジー2026～明日に架ける星～」（来年2月14日まで） JR大分駅の府 [&#8230;] The post 【観光トピック】大分県 各地でイルミネーション first appeared on 観光経済新聞 .",
+        "source": "観光経済新聞",
+        "url": "https://www.kankokeizai.com/2611301200kks/",
+        "importance": 3,
+        "published": "2026-11-30T03:00:35+00:00"
+      },
+      {
+        "title": "7～9月の国内旅行消費額は前年同期比4.3％増の8兆4354億円、過去最高",
+        "tag": null,
+        "summary": "観光庁の2026年7～9月期の旅行・観光消費動向調査（1次速報）によれば、日本人の国内旅行消費額は前年同期比4.3％増の8兆4354億円となり、過去最高となった。国内延べ旅行者数は0.5％減の1億6046万人と微減した [&#8230;] The post 7～9月の国内旅行消費額は前年同期比4.3％増の8兆4354億円、過去最高 first appeared on 観光経済新聞 .",
+        "source": "観光経済新聞",
+        "url": "https://www.kankokeizai.com/2611302000kks/",
+        "importance": 3,
+        "published": "2026-11-30T02:30:15+00:00"
+      }
+    ],
+    "tech_ai": [
+      {
+        "title": "NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止",
+        "tag": null,
+        "summary": "NHK文化センターは11月29日、同社のWebサイトが不正アクセスを受け、受講者など約121万人分の氏名や住所などが漏えいしたと発表した。現在、Webサイトは公開停止している。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+        "importance": 3,
+        "published": "2026-11-30T02:17:30+00:00"
+      },
+      {
+        "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+        "tag": null,
+        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+        "source": "ITmedia AI+",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+        "importance": 3,
+        "published": "2026-11-30T02:00:49+00:00"
+      },
+      {
+        "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
+        "tag": null,
+        "summary": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+        "importance": 3,
+        "published": "2026-11-30T01:54:57+00:00"
+      },
+      {
+        "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+        "tag": null,
+        "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 10 # Comments: 1",
+        "source": "Hacker News (Front Page)",
+        "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+        "importance": 3,
+        "published": "2026-11-30T01:40:11+00:00"
+      }
+    ]
+  }
+}
